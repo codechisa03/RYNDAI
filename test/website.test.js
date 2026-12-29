@@ -23,20 +23,16 @@ test("every link inside the website leads somewhere", () => {
       assert.ok(existsSync(join(docs, file)), link);
     } else assert.ok(ids.has(hash), link);
   }
-  // Other pages and the README link to these.
-  for (const id of ["demo", "stargazing", "recording", "latency", "questions"])
+  // Navigation and promotional sections exist on the page.
+  for (const id of ["install", "setup", "usage", "settings", "questions"])
     assert.ok(ids.has(id), id);
 });
 
 test("the website offers the current version for each system", () => {
   const downloads = links.filter((link) => link.includes("/download/"));
-  const base = `https://github.com/saadkamal/opensky/releases/download/v${version}/Opensky-${version}-`;
-  assert.deepEqual(
-    downloads,
-    ["mac-arm64.dmg", "win-x64-Setup.exe", "linux-x64.AppImage"].map(
-      (name) => base + name,
-    ),
-  );
+  const expected = `https://github.com/codechisa03/RYNDAI/releases/download/v${version}/RYNDAI-${version}-win-x64-Setup.exe`;
+  assert.ok(downloads.length >= 1);
+  for (const link of downloads) assert.equal(link, expected);
   assert.match(page, new RegExp(`Version ${version.replaceAll(".", "\\.")},`));
 });
 

@@ -964,3 +964,229 @@ footer {
     transition: none !important;
   }
 }
+
+/* RYNDAI promotional & usage-guide layout */
+.ryndai-promo {
+  background: radial-gradient(circle at 18% 0%, #173b84 0%, #050a1c 58%);
+}
+.ry-wrap {
+  width: min(1160px, calc(100% - 40px));
+  margin: 0 auto;
+}
+.ry-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(14px);
+  background: #050a1ccc;
+  border-bottom: 1px solid var(--line);
+}
+.ry-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 64px;
+}
+.ry-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 19px;
+}
+.ry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.ry-links a {
+  color: var(--text-2);
+  text-decoration: none;
+  font-size: 15px;
+}
+.ry-links a:hover {
+  color: var(--text);
+}
+.ry-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 620;
+  text-decoration: none;
+  transition: transform 0.18s var(--ease), background 0.18s var(--ease);
+}
+.ry-btn:hover {
+  background: var(--sky);
+  transform: translateY(-1px);
+}
+.ry-btn-sm {
+  padding: 9px 15px;
+  font-size: 14px;
+}
+.ry-btn-ghost {
+  background: var(--fill);
+  border: 1px solid var(--line);
+}
+.ry-btn-ghost:hover {
+  background: var(--fill-hover);
+}
+.ry-hero {
+  padding: clamp(56px, 8vw, 104px) 0;
+}
+.ry-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 40px;
+  align-items: center;
+}
+.ry-badge,
+.ry-kicker {
+  display: inline-block;
+  color: var(--ice);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.ry-hero h1 {
+  font-size: clamp(38px, 5vw, 60px);
+  margin-bottom: 18px;
+}
+.ry-lead {
+  color: var(--text-2);
+  font-size: 19px;
+  max-width: 56ch;
+  margin-bottom: 26px;
+}
+.ry-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.ry-note {
+  color: var(--text-2);
+  font-size: 14px;
+}
+.ry-hero-media {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px;
+}
+.ry-hero-media img,
+.ry-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #070e24;
+}
+.ry-hero-media figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--text-2);
+}
+.ry-section {
+  padding: clamp(56px, 7vw, 96px) 0;
+  border-top: 1px solid var(--line);
+}
+.ry-alt {
+  background: #070f28;
+}
+.ry-head {
+  max-width: 66ch;
+  margin-bottom: 36px;
+}
+.ry-head h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  margin-bottom: 12px;
+}
+.ry-head p {
+  color: var(--text-2);
+}
+.ry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 22px;
+}
+.ry-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.ry-card img {
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+}
+.ry-card-body {
+  padding: 18px 20px 22px;
+}
+.ry-step {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ok);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+.ry-card-body h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.ry-card-body p {
+  color: var(--text-2);
+  font-size: 15px;
+}
+.ry-faq {
+  display: grid;
+  gap: 14px;
+  max-width: 78ch;
+}
+.ry-faq details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 20px;
+}
+.ry-faq summary {
+  cursor: pointer;
+  font-weight: 620;
+}
+.ry-faq p {
+  margin-top: 10px;
+  color: var(--text-2);
+  font-size: 15px;
+}
+.ry-footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0;
+  color: var(--text-2);
+  font-size: 14px;
+}
+.ry-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+@media (max-width: 860px) {
+  .ry-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .ry-links {
+    display: none;
+  }
+}
