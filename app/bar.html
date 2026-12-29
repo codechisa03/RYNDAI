@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'"
+    />
+    <title>RYNDAI</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="bar.css" />
+  </head>
+  <body>
+    <main id="bar" class="surface">
+      <form id="command">
+        <button
+          type="button"
+          class="rnd"
+          id="actions"
+          aria-label="Quick actions"
+          aria-controls="quick-links"
+          aria-expanded="false"
+        >
+          <img src="../assets/icon.svg" alt="" />
+        </button>
+        <span class="sep" title="Drag to move RYNDAI" aria-hidden="true"></span>
+        <div id="command-copy">
+          <div id="state-row">
+            <span id="state-label">Idle</span>
+            <span id="sharing-source" role="status" dir="auto" hidden></span>
+          </div>
+          <textarea
+            rows="1"
+            id="prompt"
+            dir="auto"
+            placeholder="Ask RYNDAI…"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Ask RYNDAI"
+          ></textarea>
+          <span id="words" dir="auto" hidden></span>
+        </div>
+        <canvas id="wave" aria-hidden="true" hidden></canvas>
+        <i id="rec" hidden></i>
+        <i id="mark" class="st" hidden></i>
+        <button
+          type="button"
+          id="task-toggle"
+          class="rnd"
+          aria-label="Task details"
+          aria-controls="task-detail"
+          aria-expanded="false"
+          hidden
+        ></button>
+        <button id="carry" type="button" class="btn pri sm" hidden>
+          Carry on
+        </button>
+        <button
+          id="gear"
+          type="button"
+          class="rnd"
+          title="Settings"
+          aria-label="Settings"
+        ></button>
+        <button
+          id="close-reply"
+          type="button"
+          class="rnd"
+          title="Close"
+          aria-label="Close"
+          hidden
+        ></button>
+        <button
+          id="go"
+          class="rnd mic"
+          title="Start listening"
+          aria-label="Start listening"
+        ></button>
+        <button
+          type="button"
+          class="rnd"
+          id="keyboard"
+          aria-label="Type instead"
+        ></button>
+        <button
+          type="button"
+          id="mute"
+          class="rnd"
+          aria-label="Mute"
+          aria-pressed="false"
+          hidden
+        ></button>
+        <button
+          id="stop"
+          type="button"
+          class="rnd stop"
+          title="Stop"
+          aria-label="Stop"
+          hidden
+        ></button>
+      </form>
+      <section
+        id="task-detail"
+        aria-label="Task details"
+        tabindex="0"
+        hidden
+      ></section>
+      <nav hidden id="quick-links" aria-label="Quick actions">
+        <button type="button" class="qlink" data-cmd="observe">Observe</button>
+        <button
+          type="button"
+          id="toggle-screen"
+          class="qlink"
+          data-act="toggle-screen"
+        >
+          Screen: On
+        </button>
+        <button type="button" class="qlink" data-cmd="draw elephant">
+          Draw
+        </button>
+        <button type="button" class="qlink" data-act="voice">Voice</button>
+        <button type="button" class="qlink" data-cmd="open antivirus">
+          Antivirus
+        </button>
+        <button type="button" class="qlink" data-act="settings">
+          Settings
+        </button>
+      </nav>
+      <section id="sheet" hidden></section>
+      <section id="settings" hidden></section>
+    </main>
+    <div id="live" class="sr" role="status" aria-atomic="true"></div>
+    <script src="i18n.js"></script>
+    <script src="ai.js"></script>
+    <script src="ui.js"></script>
+    <script src="wave.js"></script>
+    <script src="screen-sample.js"></script>
+    <script src="bar.js"></script>
+    <script src="settings.js"></script>
+  </body>
+</html>

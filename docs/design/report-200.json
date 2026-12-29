@@ -1,0 +1,7454 @@
+{
+  "scale": 2,
+  "report": [
+    {
+      "file": "en-200\\setup-1920-welcome.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Welcome to RYNDAI",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            87.38509368896484,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Set up RYNDAI",
+          "centerHit": true,
+          "size": [
+            145.831298828125,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-ai.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Choose your AI",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Use ChatGPT\nYour plan · OpenAI · Online\nNo API key needed",
+          "centerHit": true,
+          "size": [
+            314,
+            111.60721588134766
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Use an API key\nUsage fees · Your provider · Online\nOpenAI, Google, OpenRouter",
+          "centerHit": true,
+          "size": [
+            314,
+            111.60721588134766
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Run on this PC\nFree · Local · Speed depends on this PC\n1.9 GB",
+          "centerHit": true,
+          "size": [
+            314,
+            111.60721588134766
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Use my own server\nServer rates · Your endpoint · Varies\nOllama, LM Studio, vLLM",
+          "centerHit": true,
+          "size": [
+            314,
+            111.60721588134766
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue with OpenRouter",
+          "centerHit": true,
+          "size": [
+            226.07640075683594,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-chatgpt.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Connecting ChatGPT",
+      "focus": "next",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.885414123535156,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Sign in with ChatGPT",
+          "centerHit": true,
+          "size": [
+            187.1156005859375,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-chatgpt-wait.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Connecting ChatGPT",
+      "focus": "BODY",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.885414123535156,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Finish in your browser",
+          "centerHit": true,
+          "size": [
+            193.86666870117188,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-key.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Paste your API key",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "Paste a complete key to enable testing.",
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08238220214844,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98825073242188,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06116485595703,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.23995971679688,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17009735107422,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.24700927734375,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.885414123535156,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue",
+          "centerHit": true,
+          "size": [
+            105.8333969116211,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-key-invalid.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Paste your API key",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "Paste a complete key to enable testing.",
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08238220214844,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98825073242188,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06116485595703,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.23995971679688,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17009735107422,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.24700927734375,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.885414123535156,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue",
+          "centerHit": true,
+          "size": [
+            105.8333969116211,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-key-recognized.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Paste your API key",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": false,
+      "explanation": "Check the provider before testing. Only the selected service receives your key.",
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            572.864501953125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "GPT-6.1 Terra\nSees your screen well. Billed separately from ChatGPT.\nSuggested",
+          "centerHit": true,
+          "size": [
+            588.8596801757812,
+            52.47294235229492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT-6.2 Sol\nBetter at long tasks. Costs more.",
+          "centerHit": true,
+          "size": [
+            588.8596801757812,
+            52.47294235229492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT Realtime 2.1\nHears you directly, so your voice goes to OpenAI.",
+          "centerHit": true,
+          "size": [
+            588.8596801757812,
+            52.47294235229492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.885414123535156,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Test and connect",
+          "centerHit": true,
+          "size": [
+            158.48583984375,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-server.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Connect your own server",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Server address",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Key, only if your server needs one",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            43.99669647216797
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.885414123535156,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Connect",
+          "centerHit": true,
+          "size": [
+            100.21913146972656,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-local.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Private on this PC",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83504486083984,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.04014205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.1168670654297,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose another way",
+          "centerHit": true,
+          "size": [
+            182.6381378173828,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-mic.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Let RYNDAI hear you",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.40625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.1953125,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            117.49072265625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            111.99612426757812,
+            111.99612426757812
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue without voice",
+          "centerHit": true,
+          "size": [
+            142.859619140625,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            182.17942810058594,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-access.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Share your screen?",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.72535705566406,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.5144157409668,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            113.36229705810547,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen",
+          "centerHit": true,
+          "size": [
+            84.23393249511719,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Skip for now",
+          "centerHit": true,
+          "size": [
+            77.3631820678711,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Allow screen sharing",
+          "centerHit": true,
+          "size": [
+            184.36331176757812,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-shortcut.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Call it from anywhere",
+      "focus": "H1",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.43616485595703,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.22522735595703,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            113.07310485839844,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen",
+          "centerHit": true,
+          "size": [
+            81.75088500976562,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Shortcut",
+          "centerHit": true,
+          "size": [
+            96.13058471679688,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nCtrl",
+          "centerHit": true,
+          "size": [
+            169.9935760498047,
+            131.99008178710938
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nSpace",
+          "centerHit": true,
+          "size": [
+            452.00323486328125,
+            131.99008178710938
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Skip",
+          "centerHit": true,
+          "size": [
+            26.017086029052734,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1920-ready.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "en",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI is ready",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.81510162353516,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.604164123535156,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            113.45204162597656,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen",
+          "centerHit": true,
+          "size": [
+            82.12982940673828,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Shortcut",
+          "centerHit": true,
+          "size": [
+            92.31129455566406,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Done",
+          "centerHit": true,
+          "size": [
+            76.176513671875,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Voice is off.\nTurn on",
+          "centerHit": true,
+          "size": [
+            183.3561248779297,
+            37.9935188293457
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Start using RYNDAI",
+          "centerHit": true,
+          "size": [
+            175.7973175048828,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-welcome.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Welcome to RYNDAI",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            87.38471221923828,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Set up RYNDAI",
+          "centerHit": true,
+          "size": [
+            145.8194122314453,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-ai.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Choose your AI",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Use ChatGPT\nYour plan · OpenAI · Online\nNo API key needed",
+          "centerHit": true,
+          "size": [
+            314,
+            112.32482147216797
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Use an API key\nUsage fees · Your provider · Online\nOpenAI, Google, OpenRouter",
+          "centerHit": true,
+          "size": [
+            314.0157165527344,
+            112.32482147216797
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Run on this PC\nFree · Local · Speed depends on this PC\n1.9 GB",
+          "centerHit": true,
+          "size": [
+            314,
+            112.32482147216797
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Use my own server\nServer rates · Your endpoint · Varies\nOllama, LM Studio, vLLM",
+          "centerHit": true,
+          "size": [
+            314.0157165527344,
+            112.32482147216797
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue with OpenRouter",
+          "centerHit": true,
+          "size": [
+            226.04917907714844,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-chatgpt.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Connecting ChatGPT",
+      "focus": "next",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.90114212036133,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Sign in with ChatGPT",
+          "centerHit": true,
+          "size": [
+            187.09796142578125,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-chatgpt-wait.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Connecting ChatGPT",
+      "focus": "BODY",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.90114212036133,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Finish in your browser",
+          "centerHit": true,
+          "size": [
+            193.85977172851562,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-key.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Paste your API key",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "Paste a complete key to enable testing.",
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08123016357422,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98978424072266,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06269836425781,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.2372817993164,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17738342285156,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.26542663574219,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.90114212036133,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue",
+          "centerHit": true,
+          "size": [
+            105.83032989501953,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-key-invalid.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Paste your API key",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "Paste a complete key to enable testing.",
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08123016357422,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98978424072266,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06269836425781,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.2372817993164,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17738342285156,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.26542663574219,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.90114212036133,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue",
+          "centerHit": true,
+          "size": [
+            105.83032989501953,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-key-recognized.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Paste your API key",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": false,
+      "explanation": "Check the provider before testing. Only the selected service receives your key.",
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            561.8284912109375,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "GPT-6.1 Terra\nSees your screen well. Billed separately from ChatGPT.\nSuggested",
+          "centerHit": true,
+          "size": [
+            577.8209838867188,
+            52.474857330322266
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT-6.2 Sol\nBetter at long tasks. Costs more.",
+          "centerHit": true,
+          "size": [
+            577.8209838867188,
+            52.474857330322266
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT Realtime 2.1\nHears you directly, so your voice goes to OpenAI.",
+          "centerHit": true,
+          "size": [
+            577.8209838867188,
+            52.474857330322266
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.90114212036133,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Test and connect",
+          "centerHit": true,
+          "size": [
+            158.47816467285156,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-server.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Connect your own server",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Server address",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Key, only if your server needs one",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            43.99899673461914
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Cancel",
+          "centerHit": true,
+          "size": [
+            40.90114212036133,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Connect",
+          "centerHit": true,
+          "size": [
+            100.21644592285156,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-local.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Private on this PC",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.84654998779297,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            57.050880432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose a different option",
+          "centerHit": true,
+          "size": [
+            158.14793395996094,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose another way",
+          "centerHit": true,
+          "size": [
+            182.6162872314453,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-mic.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Let RYNDAI hear you",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.40625,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.1953125,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            117.49839782714844,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            111.99459075927734,
+            111.99459075927734
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue without voice",
+          "centerHit": true,
+          "size": [
+            142.89453125,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            182.16024780273438,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-access.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Share your screen?",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.73648071289062,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.52553939819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            113.37840270996094,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen",
+          "centerHit": true,
+          "size": [
+            84.23968505859375,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Skip for now",
+          "centerHit": true,
+          "size": [
+            77.38351440429688,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Allow screen sharing",
+          "centerHit": true,
+          "size": [
+            184.34605407714844,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-shortcut.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Call it from anywhere",
+      "focus": "H1",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.45342254638672,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.22676086425781,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            113.09535217285156,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen",
+          "centerHit": true,
+          "size": [
+            81.7551040649414,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Shortcut",
+          "centerHit": true,
+          "size": [
+            96.14363098144531,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nCtrl",
+          "centerHit": true,
+          "size": [
+            169.98898315429688,
+            131.9969940185547
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nSpace",
+          "centerHit": true,
+          "size": [
+            452.03546142578125,
+            131.9969940185547
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Skip",
+          "centerHit": true,
+          "size": [
+            26.0251407623291,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\setup-1280-ready.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "en",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI is ready",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "Privacy",
+          "centerHit": true,
+          "size": [
+            83.83082580566406,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            55.61989212036133,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Microphone",
+          "centerHit": true,
+          "size": [
+            113.4727554321289,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen",
+          "centerHit": true,
+          "size": [
+            82.13250732421875,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Shortcut",
+          "centerHit": true,
+          "size": [
+            92.32241821289062,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Done",
+          "centerHit": true,
+          "size": [
+            76.18840026855469,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Voice is off.\nTurn on",
+          "centerHit": true,
+          "size": [
+            183.35536193847656,
+            37.99198532104492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Back",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Start using RYNDAI",
+          "centerHit": true,
+          "size": [
+            175.7758331298828,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close setup",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-idle.png",
+      "pixels": [
+        600,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 110,
+        "y": 0,
+        "width": 300,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": true,
+          "size": [
+            184,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Settings",
+          "centerHit": false,
+          "size": [
+            0,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Type instead",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-typing.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": true,
+          "size": [
+            359,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Settings",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Send",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-listening.png",
+      "pixels": [
+        600,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 110,
+        "y": 0,
+        "width": 300,
+        "height": 52
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": false,
+          "size": [
+            0,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Stop",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-working.png",
+      "pixels": [
+        600,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 110,
+        "y": 0,
+        "width": 300,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Stop",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-task.png",
+      "pixels": [
+        1040,
+        342
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 171
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Task details",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Stop",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-approval.png",
+      "pixels": [
+        600,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 110,
+        "y": 0,
+        "width": 300,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Stop",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-paused.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": false,
+          "size": [
+            0,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Task details",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Carry on",
+          "centerHit": true,
+          "size": [
+            82.421875,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Stop",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-done.png",
+      "pixels": [
+        600,
+        104
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 110,
+        "y": 0,
+        "width": 300,
+        "height": 52
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": false,
+          "size": [
+            0,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Task details",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-capture-error.png",
+      "pixels": [
+        1040,
+        486
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 243
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": true,
+          "size": [
+            448,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Settings",
+          "centerHit": false,
+          "size": [
+            0,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Test Screen Capture",
+          "centerHit": true,
+          "size": [
+            488,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Close",
+          "centerHit": true,
+          "size": [
+            239.5,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Screen sharing",
+          "centerHit": true,
+          "size": [
+            239.5,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\bar-error.png",
+      "pixels": [
+        1040,
+        342
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 171
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Ask RYNDAI",
+          "centerHit": true,
+          "size": [
+            448,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Settings",
+          "centerHit": false,
+          "size": [
+            0,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Close",
+          "centerHit": true,
+          "size": [
+            488,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "en-200\\review.png",
+      "pixels": [
+        704,
+        322
+      ],
+      "language": "en",
+      "dpr": 2,
+      "dimensions": [
+        352,
+        400
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 352,
+        "height": 161
+      },
+      "title": "Press Ctrl + S?",
+      "focus": "cancel",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Stop",
+          "centerHit": true,
+          "size": [
+            30,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Deny",
+          "centerHit": true,
+          "size": [
+            155.5,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Allow once",
+          "centerHit": true,
+          "size": [
+            155.5,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-welcome.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI உங்களை வரவேற்கிறது",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            112.8038558959961,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Set up RYNDAI",
+          "centerHit": true,
+          "size": [
+            145.831298828125,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-ai.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "AI சேவையைத் தேர்ந்தெடுக்கவும்",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ChatGPT பயன்படுத்தவும்\nஉங்கள் திட்டம் · OpenAI · இணையம்\nAPI சாவி தேவையில்லை",
+          "centerHit": true,
+          "size": [
+            314,
+            140.17713928222656
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API சாவியைப் பயன்படுத்தவும்\nபயன்பாட்டுக் கட்டணம் · உங்கள் சேவை · இணையம்\nOpenAI, Google, OpenRouter",
+          "centerHit": true,
+          "size": [
+            314,
+            140.17713928222656
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "இந்தக் கணினியில் இயக்கவும்\nஇலவசம் · உள்ளூரில் · வேகம் கணினியைப் பொறுத்தது\n1.9 GB",
+          "centerHit": true,
+          "size": [
+            314,
+            140.17713928222656
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "என் சேவையகத்தைப் பயன்படுத்தவும்\nசேவையகக் கட்டணம் · உங்கள் முகவரி · வேகம் மாறும்\nOllama, LM Studio, vLLM",
+          "centerHit": true,
+          "size": [
+            314,
+            140.17713928222656
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter உடன் தொடரவும்",
+          "centerHit": true,
+          "size": [
+            278.559326171875,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-chatgpt.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "ChatGPT இணைகிறது",
+      "focus": "next",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.13103485107422,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ChatGPT மூலம் உள்நுழைக",
+          "centerHit": true,
+          "size": [
+            261.0284423828125,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-chatgpt-wait.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "ChatGPT இணைகிறது",
+      "focus": "BODY",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.13103485107422,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "உலாவியில் முடிக்கவும்",
+          "centerHit": true,
+          "size": [
+            241.762451171875,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-key.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "API சாவியை ஒட்டவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "சோதிக்க முழு API சாவியை ஒட்டவும்.",
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08238220214844,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98825073242188,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06116485595703,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.23995971679688,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17009735107422,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.24700927734375,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.13103485107422,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "தொடரவும்",
+          "centerHit": true,
+          "size": [
+            138.31236267089844,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-key-invalid.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "API சாவியை ஒட்டவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "சோதிக்க முழு API சாவியை ஒட்டவும்.",
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08238220214844,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98825073242188,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06116485595703,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.23995971679688,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17009735107422,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.24700927734375,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.13103485107422,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "தொடரவும்",
+          "centerHit": true,
+          "size": [
+            138.31236267089844,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-key-recognized.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "API சாவியை ஒட்டவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": false,
+      "explanation": "சோதிக்கும் முன் சேவையைச் சரிபார்க்கவும். தேர்ந்தெடுத்த சேவைக்கு மட்டுமே சாவி அனுப்பப்படும்.",
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            572.864501953125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "GPT-6.1 Terra\nSees your screen well. Billed separately from ChatGPT.\nSuggested",
+          "centerHit": true,
+          "size": [
+            588.8596801757812,
+            52.47294235229492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT-6.2 Sol\nBetter at long tasks. Costs more.",
+          "centerHit": false,
+          "size": [
+            588.8596801757812,
+            52.47294235229492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT Realtime 2.1\nHears you directly, so your voice goes to OpenAI.",
+          "centerHit": false,
+          "size": [
+            588.8596801757812,
+            52.47294235229492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.13103485107422,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "சோதித்து இணைக்கவும்",
+          "centerHit": true,
+          "size": [
+            253.9084014892578,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-server.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "உங்கள் சேவையகத்தை இணைக்கவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Server address",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            51.99428176879883
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Key, only if your server needs one",
+          "centerHit": true,
+          "size": [
+            592.0108642578125,
+            43.99669647216797
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.13103485107422,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Connect",
+          "centerHit": true,
+          "size": [
+            100.21913146972656,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-local.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Private on இந்தக் கணினி",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.43610382080078,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.497711181640625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.25196838378906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose another way",
+          "centerHit": true,
+          "size": [
+            182.6381378173828,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-mic.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI உங்கள் குரலைக் கேட்க அனுமதிக்கவும்",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            107.68819427490234,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.333778381347656,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            107.63833618164062,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            111.99612426757812,
+            111.99612426757812
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue without voice",
+          "centerHit": true,
+          "size": [
+            142.859619140625,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            182.17942810058594,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-access.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "திரையைப் பகிரவா?",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.24662780761719,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.8922119140625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            101.54541015625,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரை",
+          "centerHit": true,
+          "size": [
+            64.90808868408203,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "இப்போது தவிர்",
+          "centerHit": true,
+          "size": [
+            115.75558471679688,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரைப் பகிர்வை அனுமதி",
+          "centerHit": true,
+          "size": [
+            265.72528076171875,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-shortcut.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Call it from anywhere",
+      "focus": "H1",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            107.90758514404297,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.55316162109375,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            101.20635986328125,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரை",
+          "centerHit": true,
+          "size": [
+            61.81675338745117,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "குறுக்குவிசை",
+          "centerHit": true,
+          "size": [
+            124.25177764892578,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nCtrl",
+          "centerHit": true,
+          "size": [
+            169.9935760498047,
+            131.99008178710938
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nSpace",
+          "centerHit": true,
+          "size": [
+            452.00323486328125,
+            131.99008178710938
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Skip",
+          "centerHit": true,
+          "size": [
+            26.017086029052734,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1920-ready.png",
+      "pixels": [
+        1128,
+        934
+      ],
+      "language": "ta",
+      "dpr": 1.5668790340423584,
+      "dimensions": [
+        720,
+        596
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI தயார்",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.03721618652344,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.68280029296875,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            101.3459701538086,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரை",
+          "centerHit": true,
+          "size": [
+            61.94639205932617,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "குறுக்குவிசை",
+          "centerHit": true,
+          "size": [
+            119.25577545166016,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "முடிந்தது",
+          "centerHit": true,
+          "size": [
+            91.50355529785156,
+            35.99911117553711
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "குரல் முடக்கப்பட்டுள்ளது.\nஇயக்கு",
+          "centerHit": true,
+          "size": [
+            324.7099914550781,
+            37.9935188293457
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.9935188293457,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI பயன்படுத்தத் தொடங்கவும்",
+          "centerHit": true,
+          "size": [
+            342.42034912109375,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.997901916503906,
+            39.997901916503906
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-welcome.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI உங்களை வரவேற்கிறது",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            112.81230163574219,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Set up RYNDAI",
+          "centerHit": true,
+          "size": [
+            145.8194122314453,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-ai.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "AI சேவையைத் தேர்ந்தெடுக்கவும்",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ChatGPT பயன்படுத்தவும்\nஉங்கள் திட்டம் · OpenAI · இணையம்\nAPI சாவி தேவையில்லை",
+          "centerHit": true,
+          "size": [
+            314,
+            140.9131622314453
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API சாவியைப் பயன்படுத்தவும்\nபயன்பாட்டுக் கட்டணம் · உங்கள் சேவை · இணையம்\nOpenAI, Google, OpenRouter",
+          "centerHit": true,
+          "size": [
+            314.0157165527344,
+            140.9131622314453
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "இந்தக் கணினியில் இயக்கவும்\nஇலவசம் · உள்ளூரில் · வேகம் கணினியைப் பொறுத்தது\n1.9 GB",
+          "centerHit": true,
+          "size": [
+            314,
+            140.9131622314453
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "என் சேவையகத்தைப் பயன்படுத்தவும்\nசேவையகக் கட்டணம் · உங்கள் முகவரி · வேகம் மாறும்\nOllama, LM Studio, vLLM",
+          "centerHit": true,
+          "size": [
+            314.0157165527344,
+            140.9131622314453
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter உடன் தொடரவும்",
+          "centerHit": true,
+          "size": [
+            278.5240478515625,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-chatgpt.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "ChatGPT இணைகிறது",
+      "focus": "next",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.15404510498047,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ChatGPT மூலம் உள்நுழைக",
+          "centerHit": true,
+          "size": [
+            260.990478515625,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-chatgpt-wait.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "ChatGPT இணைகிறது",
+      "focus": "BODY",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.15404510498047,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "உலாவியில் முடிக்கவும்",
+          "centerHit": true,
+          "size": [
+            241.74288940429688,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-key.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "API சாவியை ஒட்டவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "சோதிக்க முழு API சாவியை ஒட்டவும்.",
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08123016357422,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98978424072266,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06269836425781,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.2372817993164,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17738342285156,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.26542663574219,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.15404510498047,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "தொடரவும்",
+          "centerHit": true,
+          "size": [
+            138.3027801513672,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-key-invalid.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "API சாவியை ஒட்டவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "explanation": "சோதிக்க முழு API சாவியை ஒட்டவும்.",
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenAI",
+          "centerHit": true,
+          "size": [
+            74.08123016357422,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Google",
+          "centerHit": true,
+          "size": [
+            71.98978424072266,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "OpenRouter",
+          "centerHit": true,
+          "size": [
+            103.06269836425781,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Vercel",
+          "centerHit": true,
+          "size": [
+            64.2372817993164,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "DeepSeek",
+          "centerHit": true,
+          "size": [
+            89.17738342285156,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "TrustedRouter",
+          "centerHit": true,
+          "size": [
+            115.26542663574219,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.15404510498047,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "தொடரவும்",
+          "centerHit": true,
+          "size": [
+            138.3027801513672,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-key-recognized.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "API சாவியை ஒட்டவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": false,
+      "explanation": "சோதிக்கும் முன் சேவையைச் சரிபார்க்கவும். தேர்ந்தெடுத்த சேவைக்கு மட்டுமே சாவி அனுப்பப்படும்.",
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "API key",
+          "centerHit": true,
+          "size": [
+            561.8284912109375,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "GPT-6.1 Terra\nSees your screen well. Billed separately from ChatGPT.\nSuggested",
+          "centerHit": true,
+          "size": [
+            577.8209838867188,
+            52.474857330322266
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT-6.2 Sol\nBetter at long tasks. Costs more.",
+          "centerHit": false,
+          "size": [
+            577.8209838867188,
+            52.474857330322266
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "GPT Realtime 2.1\nHears you directly, so your voice goes to OpenAI.",
+          "centerHit": false,
+          "size": [
+            577.8209838867188,
+            52.474857330322266
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.15404510498047,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "சோதித்து இணைக்கவும்",
+          "centerHit": true,
+          "size": [
+            253.88270568847656,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-server.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "உங்கள் சேவையகத்தை இணைக்கவும்",
+      "focus": "INPUT",
+      "clippedText": [],
+      "disabledNext": true,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Server address",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            51.98737716674805
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Key, only if your server needs one",
+          "centerHit": true,
+          "size": [
+            592.0208129882812,
+            43.99899673461914
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ரத்து செய்",
+          "centerHit": true,
+          "size": [
+            78.15404510498047,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Connect",
+          "centerHit": true,
+          "size": [
+            100.21644592285156,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-local.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Private on இந்தக் கணினி",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.45642852783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            36.51382064819336,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "வேறு வழியைத் தேர்வுசெய்",
+          "centerHit": true,
+          "size": [
+            206.29837036132812,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Choose another way",
+          "centerHit": true,
+          "size": [
+            182.6162872314453,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-mic.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI உங்கள் குரலைக் கேட்க அனுமதிக்கவும்",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            107.70162200927734,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.34375,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            107.63871765136719,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            111.99459075927734,
+            111.99459075927734
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Continue without voice",
+          "centerHit": true,
+          "size": [
+            142.89453125,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Turn on microphone",
+          "centerHit": true,
+          "size": [
+            182.16024780273438,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-access.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "திரையைப் பகிரவா?",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.2677230834961,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.909854888916016,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            101.55308532714844,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரை",
+          "centerHit": true,
+          "size": [
+            64.91345977783203,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "இப்போது தவிர்",
+          "centerHit": true,
+          "size": [
+            115.78435516357422,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரைப் பகிர்வை அனுமதி",
+          "centerHit": true,
+          "size": [
+            265.6922912597656,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-shortcut.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "Call it from anywhere",
+      "focus": "H1",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            107.9217758178711,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.563899993896484,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            101.2071304321289,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரை",
+          "centerHit": true,
+          "size": [
+            61.831329345703125,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "குறுக்குவிசை",
+          "centerHit": true,
+          "size": [
+            124.26021575927734,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nCtrl",
+          "centerHit": true,
+          "size": [
+            169.98898315429688,
+            131.9969940185547
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": " \nSpace",
+          "centerHit": true,
+          "size": [
+            452.03546142578125,
+            131.9969940185547
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Skip",
+          "centerHit": true,
+          "size": [
+            26.0251407623291,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\setup-1280-ready.png",
+      "pixels": [
+        716,
+        592
+      ],
+      "language": "ta",
+      "dpr": 0.993630588054657,
+      "dimensions": [
+        720,
+        595
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 596
+      },
+      "title": "RYNDAI தயார்",
+      "focus": "H1",
+      "clippedText": [],
+      "disabledNext": false,
+      "controls": [
+        {
+          "name": "தனியுரிமை",
+          "centerHit": true,
+          "size": [
+            108.06330108642578,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "AI",
+          "centerHit": true,
+          "size": [
+            34.70542907714844,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒலிவாங்கி",
+          "centerHit": true,
+          "size": [
+            101.3486557006836,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரை",
+          "centerHit": true,
+          "size": [
+            61.957130432128906,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "குறுக்குவிசை",
+          "centerHit": true,
+          "size": [
+            119.25961303710938,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "முடிந்தது",
+          "centerHit": true,
+          "size": [
+            91.50470733642578,
+            35.99489212036133
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "குரல் முடக்கப்பட்டுள்ளது.\nஇயக்கு",
+          "centerHit": true,
+          "size": [
+            324.7402648925781,
+            37.99198532104492
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "பின்னால்",
+          "centerHit": true,
+          "size": [
+            37.99198532104492,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI பயன்படுத்தத் தொடங்கவும்",
+          "centerHit": true,
+          "size": [
+            342.3681945800781,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்பை மூடு",
+          "centerHit": true,
+          "size": [
+            39.98908233642578,
+            39.98908233642578
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-idle.png",
+      "pixels": [
+        600,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 110,
+        "y": 0,
+        "width": 300,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": true,
+          "size": [
+            184,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "அமைப்புகள்",
+          "centerHit": false,
+          "size": [
+            0,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "Type instead",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-typing.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": true,
+          "size": [
+            359,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்புகள்",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "Send",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-listening.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": false,
+          "size": [
+            0,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "நிறுத்து",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-working.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "நிறுத்து",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-task.png",
+      "pixels": [
+        1040,
+        342
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 171
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "??? ??????",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "நிறுத்து",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-approval.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "BODY",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "நிறுத்து",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-paused.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": false,
+          "size": [
+            0,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "??? ??????",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "தொடர்",
+          "centerHit": true,
+          "size": [
+            87.1796875,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "நிறுத்து",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-done.png",
+      "pixels": [
+        1040,
+        104
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 52
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": false,
+          "size": [
+            0,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "??? ??????",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-capture-error.png",
+      "pixels": [
+        1040,
+        486
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 243
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": true,
+          "size": [
+            448,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்புகள்",
+          "centerHit": false,
+          "size": [
+            0,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "திரைப் பதிவைச் சோதி",
+          "centerHit": true,
+          "size": [
+            488,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "மூடு",
+          "centerHit": true,
+          "size": [
+            239.5,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "திரைப் பகிர்வு",
+          "centerHit": true,
+          "size": [
+            239.5,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\bar-error.png",
+      "pixels": [
+        1040,
+        342
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        520,
+        450
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 520,
+        "height": 171
+      },
+      "focus": "prompt",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "Quick actions",
+          "centerHit": true,
+          "size": [
+            36,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "RYNDAI-யிடம் கேளுங்கள்",
+          "centerHit": true,
+          "size": [
+            448,
+            20.296875
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "அமைப்புகள்",
+          "centerHit": false,
+          "size": [
+            0,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": true
+        },
+        {
+          "name": "மூடு",
+          "centerHit": true,
+          "size": [
+            488,
+            36
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "file": "ta-200\\review.png",
+      "pixels": [
+        704,
+        358
+      ],
+      "language": "ta",
+      "dpr": 2,
+      "dimensions": [
+        352,
+        400
+      ],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 352,
+        "height": 179
+      },
+      "title": "Ctrl + S அழுத்தவா?",
+      "focus": "cancel",
+      "clippedText": [],
+      "controls": [
+        {
+          "name": "நிறுத்து",
+          "centerHit": true,
+          "size": [
+            30,
+            30
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "மறு",
+          "centerHit": true,
+          "size": [
+            155.5,
+            54.59375
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        },
+        {
+          "name": "ஒருமுறை அனுமதி",
+          "centerHit": true,
+          "size": [
+            155.5,
+            54.59375
+          ],
+          "outsideViewport": false,
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "locale": "en",
+      "name": "Sign-in offers cancellation and switching 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Missing key explained 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Invalid key explained 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Masked key and recognized provider 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to ai 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to mic 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to access 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to shortcut 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to ready 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Finished setup with both permissions skipped 1920",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Sign-in offers cancellation and switching 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Missing key explained 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Invalid key explained 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Masked key and recognized provider 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to ai 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to mic 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to access 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to shortcut 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Navigate to ready 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Finished setup with both permissions skipped 1280",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "name": "Protected approval controls",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Sign-in offers cancellation and switching 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Missing key explained 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Invalid key explained 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Masked key and recognized provider 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to ai 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to mic 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to access 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to shortcut 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to ready 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Finished setup with both permissions skipped 1920",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Sign-in offers cancellation and switching 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Missing key explained 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Invalid key explained 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Masked key and recognized provider 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to ai 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to mic 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to access 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to shortcut 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Navigate to ready 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Finished setup with both permissions skipped 1280",
+      "pass": true
+    },
+    {
+      "locale": "ta",
+      "name": "Protected approval controls",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

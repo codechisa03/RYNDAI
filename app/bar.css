@@ -1,0 +1,336 @@
+/* The floating RYNDAI capsule and expandable sheet. See design/COMPONENTS.md. */
+#bar {
+  --command-height: 52px;
+  backdrop-filter: blur(22px) saturate(160%);
+  background: var(--color-capsule);
+  border: 0;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 12px 36px var(--color-shadow);
+  color: var(--color-text);
+  font-family: "Segoe UI", "Nirmala UI", system-ui, sans-serif;
+  margin: 0 auto;
+  overflow: hidden;
+  transition:
+    width var(--motion-quick) var(--ease-out),
+    box-shadow var(--motion-quick) var(--ease-out);
+  width: 300px;
+}
+#bar:has(#task-detail:not([hidden])),
+#bar:has(#quick-links:not([hidden])),
+#bar:has(#sheet:not([hidden])),
+#bar:has(#settings:not([hidden])) {
+  border-radius: var(--radius-sheet);
+}
+@media (prefers-reduced-motion: reduce) {
+  #bar,
+  #bar * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+#command {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  height: var(--command-height);
+  padding: 0 10px;
+}
+#bar :focus-visible {
+  outline: 2px solid var(--color-ice);
+  outline-offset: 2px;
+}
+#bar #prompt:focus-visible {
+  outline-offset: 0;
+}
+#command .rnd:not(#gear),
+#command #gear:is(:focus-visible, .wide #gear) {
+  width: 36px;
+  height: 36px;
+}
+#command #stop {
+  color: var(--color-capsule);
+  background: var(--color-stop);
+}
+#command #go.mic {
+  background: var(--color-indigo);
+}
+#command-copy {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+#state-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--size-caption);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-text-2);
+}
+#state-label {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#bar:is([data-state="listening"], [data-state="working"], [data-state="typing"])
+  #state-label {
+  color: var(--color-ice);
+}
+#bar:is([data-state="paused"], [data-state="waiting"], [data-state="muted"])
+  #state-label {
+  color: var(--color-warn);
+}
+#bar:is([data-state="recording"], [data-state="error"]) #state-label {
+  color: var(--color-stop);
+}
+#bar[data-state="done"] #state-label,
+#sharing-source {
+  color: var(--color-ok);
+}
+#task-toggle svg {
+  transform: rotate(90deg);
+}
+#task-toggle[aria-expanded="true"] svg {
+  transform: rotate(-90deg);
+}
+#task-detail {
+  padding: var(--space-3) var(--space-4);
+  max-height: calc(var(--room) - var(--command-height));
+  overflow: auto;
+  overflow-wrap: anywhere;
+  background: var(--color-surface-solid);
+  line-height: 1.55;
+}
+#task-detail b {
+  font-size: var(--size-caption);
+  color: var(--color-ice);
+}
+#task-detail p {
+  margin-bottom: var(--space-2);
+}
+#task-detail ol {
+  padding-inline-start: var(--space-5);
+}
+#command img {
+  border-radius: var(--radius-small);
+  flex: none;
+  height: 26px;
+  width: 26px;
+}
+.sep {
+  -webkit-app-region: drag;
+  background: linear-gradient(var(--color-line), var(--color-line)) center / 1px
+    100% no-repeat;
+  margin: 0 -8px;
+  flex: none;
+  height: 26px;
+  width: 17px;
+}
+#prompt {
+  background: none;
+  border: 0;
+  width: 100%;
+  min-width: 0;
+  outline: 0;
+  resize: none;
+  max-height: calc(var(--command-height) - var(--space-6));
+  line-height: 1.45;
+  padding: 0;
+  scrollbar-width: thin;
+  text-overflow: ellipsis;
+  user-select: text;
+}
+#prompt::placeholder {
+  color: var(--color-text-3);
+  opacity: 1;
+}
+/* While RYNDAI listens or is paused, the first key already goes in here. */
+.unseen #prompt {
+  opacity: 0;
+  position: absolute;
+  width: 0;
+}
+#words {
+  font-size: var(--size-label);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#wave {
+  flex: none;
+  height: 26px;
+  width: 104px;
+}
+#sharing-source {
+  border-inline-start: 3px solid var(--color-ok);
+  flex: 0 1 auto;
+  max-width: 65%;
+  min-width: 0;
+  overflow: hidden;
+  padding-inline-start: 6px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#mute[aria-pressed="true"] {
+  color: var(--color-stop);
+  background: var(--color-fill);
+}
+.listening:not(.heard) #wave {
+  flex: 0 1 80px;
+  min-width: 0;
+}
+.heard #wave {
+  width: 56px;
+}
+#rec {
+  background: var(--color-stop);
+  border-radius: 50%;
+  flex: none;
+  height: 9px;
+  margin: 0 2px;
+  width: 9px;
+}
+/* Always in the Tab order, but it takes no room until it’s needed. Then it
+   takes room from the field, so the bar and the microphone stay put. */
+#gear {
+  margin-left: -9px;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    margin var(--motion-quick) var(--ease-out),
+    opacity var(--motion-quick),
+    width var(--motion-quick) var(--ease-out);
+  width: 0;
+}
+.wide #gear,
+#gear:focus-visible {
+  margin-left: 0;
+  opacity: 1;
+  width: 30px;
+}
+#carry {
+  white-space: nowrap;
+}
+#quick-links {
+  border-top: 1px solid var(--color-line);
+  display: none;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 10px 8px;
+}
+#bar #quick-links:not([hidden]) {
+  display: flex;
+}
+.qlink {
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: var(--size-label);
+  padding: 3px 10px;
+  transition: background var(--motion-quick) var(--ease-out);
+}
+.qlink:hover {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+#bar.paged #quick-links {
+  display: none;
+}
+
+#sheet,
+#settings {
+  max-height: calc(var(--room) - var(--command-height));
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px 16px 16px;
+}
+#settings {
+  /* Each page restores its own scroll position when its contents change. */
+  overflow-anchor: none;
+  padding-bottom: 8px;
+}
+/* The same page change hides the command and frees its space for the list. */
+#bar.paged {
+  --command-height: 0px;
+}
+.paged #command {
+  display: none;
+}
+.head {
+  align-items: center;
+  background: inherit;
+  display: flex;
+  font-size: var(--size-heading);
+  font-weight: 630;
+  gap: 8px;
+  height: 46px;
+  letter-spacing: -0.012em;
+  margin-left: -8px;
+}
+.head .rnd {
+  background: none;
+}
+.head .rnd:hover {
+  background: var(--color-fill);
+}
+.reply {
+  line-height: 1.45;
+  max-height: 262px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.reply > * + * {
+  margin-top: 10px;
+}
+.reply ol,
+.reply ul {
+  padding-left: 24px;
+}
+.reply li + li {
+  margin-top: 4px;
+}
+.reply a {
+  color: var(--color-ice);
+  cursor: pointer;
+}
+.cmds > div {
+  border-top: 1px solid var(--color-line);
+  display: flex;
+  font-weight: 560;
+  gap: 12px;
+  padding: 8px 0;
+}
+.cmds > div:first-child {
+  border: 0;
+}
+.cmds span {
+  color: var(--color-text-2);
+  font-size: var(--size-caption);
+  font-weight: 400;
+  margin-left: auto;
+  text-align: right;
+}
+.problem {
+  color: var(--color-warn);
+  font-size: var(--size-caption);
+  padding: 6px 0 8px;
+}
+/* Focus moves to the title when a page opens. It isn't a control. */
+.head [role="heading"]:focus {
+  outline: none;
+}
+.capture-preview img {
+  display: block;
+  width: 100%;
+  max-height: 35vh;
+  object-fit: contain;
+  border-radius: var(--radius-control);
+}

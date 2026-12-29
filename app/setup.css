@@ -1,0 +1,818 @@
+/* Setup, the drag helper and the practice panel. See design/COMPONENTS.md. */
+#win {
+  border-radius: var(--radius-window);
+  height: 596px;
+  overflow: hidden;
+  position: relative;
+  width: 720px;
+}
+#sky {
+  background: linear-gradient(
+    var(--color-surface-top),
+    var(--color-surface-bottom)
+  );
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%;
+}
+#scrim {
+  background: linear-gradient(
+    transparent 45%,
+    color-mix(in srgb, var(--color-surface-bottom) 78%, transparent) 88%
+  );
+  inset: 0;
+  position: absolute;
+  transition: opacity var(--motion-quick);
+}
+.bright #scrim {
+  opacity: 0;
+}
+#win::after {
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--color-line);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+#move {
+  -webkit-app-region: drag;
+  height: 48px;
+  inset: 0 0 auto;
+  position: absolute;
+}
+#close {
+  -webkit-app-region: no-drag;
+  background: var(--color-fill);
+  border-radius: 50%;
+  display: grid;
+  height: 24px;
+  left: 15px;
+  place-items: center;
+  position: absolute;
+  top: 15px;
+  width: 24px;
+}
+#close svg {
+  opacity: 0.85;
+  width: 14px;
+}
+#close:hover {
+  background: var(--color-fill-hover);
+}
+.win #close {
+  background: none;
+  border-radius: 0 var(--radius-window) 0 0;
+  height: 34px;
+  left: auto;
+  right: 0;
+  top: 0;
+  width: 46px;
+}
+.win #close:hover {
+  background: var(--color-fill-hover);
+}
+
+/* Setup navigation stays outside the scrolling panel. */
+#win {
+  --ui: "Segoe UI", "Nirmala UI", system-ui, sans-serif;
+  font-family: var(--ui);
+  background: var(--color-surface-solid);
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--space-8);
+}
+#sky {
+  opacity: 0.09;
+  pointer-events: none;
+}
+#scrim {
+  background: linear-gradient(var(--color-surface-solid), transparent);
+}
+#close,
+.win #close {
+  height: 40px;
+  width: 40px;
+  top: var(--space-1);
+}
+.win #close {
+  right: var(--space-2);
+}
+#move {
+  height: 40px;
+}
+#rail {
+  display: flex;
+  position: relative;
+  gap: var(--space-2);
+  margin: 0 var(--space-8);
+  font-size: var(--size-caption);
+}
+#rail > * {
+  flex: auto;
+  min-height: 36px;
+  display: grid;
+  place-items: center;
+  border-bottom: 2px solid var(--color-line);
+  color: var(--color-text-2);
+  padding: var(--space-1);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+#rail button {
+  border-color: var(--color-ice);
+}
+#rail button:not(:disabled):hover {
+  background: var(--color-fill);
+}
+#rail [aria-current] {
+  opacity: 1;
+  color: var(--color-ice);
+  font-weight: 650;
+}
+#view {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--space-6) var(--space-8) 0;
+  overflow: auto;
+  gap: var(--space-5);
+  position: relative;
+  scroll-padding: var(--space-4) 0 90px;
+}
+#view > * {
+  position: relative;
+  inset: auto;
+  flex: none;
+  min-width: 0;
+}
+#view .copy {
+  order: -1;
+}
+#view h1 {
+  font-size: var(--size-title);
+  line-height: 1.35;
+  letter-spacing: normal;
+  color: var(--color-text);
+}
+#view .sub {
+  max-width: none;
+  color: var(--color-text-2);
+  font-size: var(--size-body);
+  margin-top: var(--space-1);
+}
+#view .foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding: var(--space-4) 0 var(--space-5);
+  background: var(--color-surface-solid);
+  border-top: 1px solid var(--color-line);
+  gap: var(--space-3);
+}
+#view .foot button {
+  min-height: 40px;
+  white-space: normal;
+}
+#view .foot .back {
+  background: var(--color-fill);
+  color: var(--color-text);
+  box-shadow: inset 0 0 0 1px var(--color-outline);
+}
+#view .field {
+  border: 1px solid var(--color-outline);
+}
+#view .field:focus {
+  border-color: var(--color-ice);
+}
+#view .chips button {
+  min-height: 36px;
+  box-shadow: inset 0 0 0 1px var(--color-outline);
+}
+#view .way:lang(ta) {
+  padding: var(--space-3);
+  gap: var(--space-2);
+}
+#view.ai:lang(ta) {
+  padding-top: var(--space-4);
+  gap: var(--space-3);
+}
+#view .way:lang(ta) strong {
+  font-size: var(--size-lead);
+}
+#view .way:lang(ta) em {
+  padding-top: var(--space-1);
+}
+#view .foot .btn:disabled {
+  opacity: 1;
+  color: var(--color-text-2);
+  background: var(--color-well);
+}
+#win :is(button, input, select):focus-visible {
+  outline: 2px solid var(--color-ice);
+  outline-offset: 2px;
+}
+#view .stage {
+  height: 212px;
+}
+#view.welcome .stage {
+  height: 100px;
+}
+#view.welcome:lang(ta) .stage {
+  height: 64px;
+}
+#view .privacy {
+  padding: var(--space-2) var(--space-5);
+  background: var(--color-well);
+  border-radius: var(--radius-card);
+}
+#view .privacy .ln {
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+  font-size: var(--size-lead);
+}
+#view .privacy svg {
+  width: 24px;
+  flex: none;
+  color: var(--color-ice);
+}
+#view .privacy small {
+  margin-top: var(--space-1);
+  font-size: var(--size-label);
+}
+#view .card {
+  max-height: none;
+  overflow: visible;
+  background: var(--color-well);
+  padding-bottom: var(--space-5);
+}
+#view .ln .r {
+  flex-shrink: 1;
+  max-width: 42%;
+  overflow-wrap: anywhere;
+}
+#view .stage.paper {
+  height: auto;
+}
+#view .keys {
+  height: 184px;
+}
+#view .logo {
+  height: 64px;
+  width: 64px;
+  animation: none;
+}
+#view .sum > * {
+  background: var(--color-primary);
+}
+#view .tog {
+  color: var(--color-text);
+}
+#view .try-now {
+  color: var(--color-ice);
+  font-size: var(--size-heading);
+}
+#key-help {
+  color: var(--color-ice);
+  margin-top: var(--space-3);
+}
+#view .in {
+  animation-duration: var(--motion-quick);
+  animation-delay: 0ms;
+}
+#view .paper .roll > div {
+  transition-duration: var(--motion-quick);
+}
+@media (prefers-reduced-motion: reduce) {
+  #win *,
+  #win *::before,
+  #win *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Words arrive one after the other, heading first. */
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+.in {
+  animation: arrive var(--motion-quick) var(--ease-out) both;
+}
+.d1 {
+  animation-delay: 70ms;
+}
+.d2 {
+  animation-delay: 140ms;
+}
+.d3 {
+  animation-delay: 210ms;
+}
+/* Focus moves here so screen readers say where you are. It isn't a control,
+   so nothing is drawn around it. */
+h1:focus,
+h1:focus-visible {
+  outline: none;
+}
+h1 {
+  font-size: var(--size-display);
+  font-weight: 640;
+  letter-spacing: -0.026em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.sub {
+  color: var(--color-text-2);
+  font-size: var(--size-lead);
+  line-height: 1.45;
+  margin-top: 10px;
+  max-width: 30em;
+  text-wrap: pretty;
+}
+.copy {
+  bottom: 92px;
+  left: 72px;
+  position: absolute;
+  right: 40px;
+}
+.copy.top {
+  bottom: auto;
+  top: 56px;
+}
+.bright .copy h1 {
+  color: var(--color-on-light);
+}
+.bright .copy .sub {
+  color: var(--color-on-light-2);
+}
+.foot {
+  align-items: center;
+  bottom: 24px;
+  display: flex;
+  gap: 22px;
+  left: 20px;
+  position: absolute;
+  right: 28px;
+}
+.foot .gap {
+  flex: 1;
+}
+.foot .btn {
+  box-shadow: 0 10px 26px -10px var(--color-glow);
+  font-size: var(--size-body);
+  min-height: 42px;
+  padding: 8px 22px;
+}
+.foot .btn:disabled {
+  box-shadow: none;
+}
+.bright .foot .btn.pri {
+  background: var(--color-accent);
+  color: var(--color-text);
+}
+.rnd.back {
+  height: 38px;
+  width: 38px;
+}
+.rnd.back svg {
+  width: 18px;
+}
+.win .rnd.back {
+  border-radius: var(--radius-pill);
+}
+.bright .rnd.back {
+  background: color-mix(in srgb, var(--color-on-light) 12%, transparent);
+  color: var(--color-on-light);
+}
+.stage {
+  display: grid;
+  height: 332px;
+  left: 72px;
+  place-items: center;
+  position: absolute;
+  right: 40px;
+  top: 50px;
+}
+
+/* The bar, as it looks on the desktop */
+.sample {
+  align-items: center;
+  border-radius: var(--radius-sheet);
+  display: flex;
+  gap: 9px;
+  height: 46px;
+  padding: 0 8px 0 9px;
+  width: 372px;
+}
+.sample img {
+  border-radius: var(--radius-small);
+  height: 30px;
+  width: 30px;
+}
+.sample span {
+  flex: 1;
+  font-size: var(--size-body);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sample canvas {
+  height: 26px;
+  width: 64px;
+}
+
+/* Microphone */
+.micbig {
+  animation: call 2.2s ease-out infinite;
+  background: linear-gradient(
+    160deg,
+    var(--color-ice),
+    var(--color-sky) 55%,
+    var(--color-indigo)
+  );
+  border-radius: 50%;
+  display: grid;
+  height: 112px;
+  place-items: center;
+  position: relative;
+  transition: transform var(--motion-quick) var(--ease-out);
+  width: 112px;
+}
+.micbig:hover {
+  transform: scale(1.05);
+}
+.micbig svg {
+  width: 46px;
+}
+@keyframes call {
+  from {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-ice) 50%, transparent);
+  }
+  70%,
+  to {
+    box-shadow: 0 0 0 46px transparent;
+  }
+}
+.micbig.no {
+  animation: none;
+  background: var(--color-off);
+  box-shadow: 0 0 0 12px var(--color-fill);
+}
+.micbig.no::after {
+  background: var(--color-primary);
+  border-radius: var(--radius-small);
+  box-shadow: 0 0 0 4px var(--color-off);
+  content: "";
+  height: 5px;
+  position: absolute;
+  transform: rotate(45deg);
+  width: 62px;
+}
+
+/* Things to say */
+.paper {
+  background: var(--color-primary);
+  border-radius: var(--radius-tile);
+  box-shadow: 0 30px 60px -20px var(--color-shadow);
+  color: var(--color-on-light);
+  display: block;
+  overflow: hidden;
+}
+.paper h2 {
+  border-bottom: 1px solid
+    color-mix(in srgb, var(--color-on-light) 10%, transparent);
+  font-size: var(--size-lead);
+  font-weight: 640;
+  padding: 13px 20px;
+}
+.paper .roll {
+  height: 282px;
+  overflow: hidden;
+}
+.paper .roll > div {
+  transition: transform 1s cubic-bezier(0.4, 0, 0.15, 1);
+}
+.say {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  padding: 13px 20px;
+}
+.say svg {
+  border-radius: var(--radius-control);
+  flex: none;
+  height: 72px;
+  width: 118px;
+}
+.say b {
+  font-size: var(--size-lead);
+  letter-spacing: -0.01em;
+}
+.say p {
+  color: var(--color-on-light-2);
+  font-size: var(--size-caption);
+  margin-top: 1px;
+}
+
+/* Four ways to connect an AI */
+.ways {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.way {
+  display: flex;
+  gap: var(--space-3);
+  text-align: start;
+  padding: var(--space-4);
+  align-items: flex-start;
+  background: var(--color-well);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius-card);
+  transition: background var(--motion-quick);
+}
+.way.big {
+  background: var(--color-on-light);
+  border-color: var(--color-ice);
+}
+.way:hover {
+  background: var(--color-surface-solid);
+  border-color: var(--color-ice);
+}
+.way svg {
+  width: 24px;
+  flex: none;
+  color: var(--color-ice);
+}
+.way span {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-1);
+  overflow-wrap: anywhere;
+  align-self: stretch;
+}
+.way strong {
+  font-size: var(--size-heading);
+  font-weight: 620;
+}
+.way small,
+.way em {
+  font-size: var(--size-caption);
+  color: var(--color-text-2);
+  font-style: normal;
+}
+.way em {
+  margin-top: auto;
+  padding-top: var(--space-2);
+  color: var(--color-ice);
+}
+
+/* Cards */
+.card {
+  background: color-mix(in srgb, var(--color-surface-solid) 80%, transparent);
+  border-radius: var(--radius-sheet);
+  box-shadow: inset 0 0 0 1px var(--color-line);
+  left: 72px;
+  max-height: 336px;
+  overflow: auto;
+  padding: 10px 24px;
+  position: absolute;
+  right: 40px;
+  top: 176px;
+}
+.card .ln {
+  font-size: var(--size-body);
+  gap: 15px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+}
+.card .st {
+  height: 24px;
+  width: 24px;
+}
+.card.large .ln {
+  font-size: var(--size-heading);
+  font-weight: 600;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+.card.large .ln small {
+  font-weight: 400;
+}
+.card.large .st {
+  height: 30px;
+  width: 30px;
+}
+.card .field {
+  height: 52px;
+  margin-top: 12px;
+  padding: 0 18px;
+}
+.card .keyw .field {
+  padding-right: 180px;
+}
+.card .keyw .tag {
+  top: 12px;
+}
+.card .keyw .st {
+  height: 20px;
+  width: 20px;
+}
+.card .field.short {
+  height: 44px;
+  margin-top: 10px;
+}
+
+/* Key caps you can press */
+.keys {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  height: 220px;
+  left: 72px;
+  position: absolute;
+  right: 40px;
+  top: 96px;
+}
+.kc {
+  background: linear-gradient(
+    175deg,
+    var(--color-primary),
+    var(--color-key-face)
+  );
+  border-radius: var(--radius-sheet);
+  box-shadow:
+    0 14px 0 var(--color-key-side),
+    0 40px 50px -8px var(--color-shadow);
+  color: var(--color-on-light);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  font-size: var(--size-heading);
+  font-weight: 560;
+  height: 132px;
+  justify-content: space-between;
+  max-width: 170px;
+  padding: 18px 20px;
+  text-align: left;
+  transition:
+    box-shadow 140ms,
+    transform 140ms;
+}
+.kc.wide {
+  flex: 2.7;
+  max-width: none;
+}
+.kc span {
+  font-size: var(--size-title);
+  line-height: 1;
+}
+.kc.down {
+  box-shadow:
+    0 3px 0 var(--color-key-side),
+    0 0 70px var(--color-glow);
+  transform: translateY(11px);
+}
+
+/* Ready */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(240px) scale(0.8);
+  }
+}
+.logo {
+  animation: rise var(--motion-climb) var(--ease-out) both;
+  border-radius: 25%;
+  height: 104px;
+  left: 68px;
+  position: absolute;
+  top: 74px;
+  width: 104px;
+}
+.sum {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  left: 72px;
+  position: absolute;
+  right: 40px;
+  top: 196px;
+}
+.sum > * {
+  align-items: center;
+  background: color-mix(in srgb, var(--color-primary) 76%, transparent);
+  border-radius: var(--radius-card);
+  color: var(--color-on-light);
+  display: flex;
+  font-size: var(--size-label);
+  font-weight: 570;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 16px 7px 11px;
+}
+.sum button {
+  background: color-mix(in srgb, var(--color-warn) 30%, var(--color-primary));
+}
+.sum u {
+  text-underline-offset: 3px;
+}
+.tog {
+  align-items: center;
+  color: var(--color-on-light);
+  display: flex;
+  font-size: var(--size-label);
+  font-weight: 550;
+  gap: 10px;
+  min-height: 38px;
+}
+
+/* Dots for where you are in a short series */
+.pips {
+  display: flex;
+  gap: 6px;
+}
+.pips i {
+  background: var(--color-fill-hover);
+  border-radius: 50%;
+  height: 7px;
+  width: 7px;
+}
+.pips .now {
+  background: var(--color-primary);
+}
+
+/* The tile to drag into System Settings */
+#helper {
+  align-items: center;
+  border-radius: var(--radius-window);
+  display: flex;
+  gap: 18px;
+  height: 100vh;
+  padding: 16px 18px;
+}
+#tile {
+  border-radius: var(--radius-card);
+  cursor: grab;
+  flex: none;
+}
+#tile img {
+  display: block;
+  height: 74px;
+  width: 74px;
+}
+#tile:hover img {
+  transform: scale(1.04);
+}
+#helper b {
+  font-size: var(--size-heading);
+  font-weight: 630;
+  letter-spacing: -0.015em;
+}
+#helper p {
+  color: var(--color-text-2);
+  font-size: var(--size-caption);
+  line-height: 1.4;
+  margin-top: 2px;
+}
+#helper .link {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* Practice, on the real desktop */
+#coach {
+  border-radius: var(--radius-window);
+  padding: 20px 22px 18px 26px;
+  zoom: min(1, 100vw / 320px);
+}
+#coach h1 {
+  font-size: var(--size-title);
+}
+#coach .sub {
+  font-size: var(--size-body);
+  margin-top: 5px;
+  max-width: none;
+}
+#row {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+  height: 42px;
+  margin-top: 15px;
+}
+#row .pips {
+  margin-right: auto;
+}
+#row .btn {
+  font-size: var(--size-body);
+  min-height: 42px;
+  padding: 8px 22px;
+}
