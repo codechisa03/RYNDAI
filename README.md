@@ -1,20 +1,74 @@
-# RYNDAI
+# RYNDAI — Desktop AI for Everyone
 
-RYNDAI is a Windows desktop assistant under development. Use the local source for this build. The archived downloads below belong to the upstream project.
+**Control your Windows desktop by voice or text.** RYNDAI is a free, open-source Electron + native Windows automation assistant that sees your screen when you allow it, understands natural voice or typed instructions, and performs clicks, scrolling, app launches, and typing—with built-in safety approvals before anything risky runs.
 
-- [Feature status](docs/FEATURE_STATUS.md)
-- [Windows test results](docs/TEST_RESULTS.md)
+🌐 **Website & Visual Guide:** https://codechisa03.github.io/RYNDAI/  
+📦 **Download Windows Installer (.exe):** [RYNDAI-0.9.19-win-x64-Setup.exe](https://github.com/codechisa03/RYNDAI/releases/download/v0.9.19/RYNDAI-0.9.19-win-x64-Setup.exe) · [All Releases](https://github.com/codechisa03/RYNDAI/releases)
+
+<p align="center">
+  <img src="docs/screenshots/bar-reply.png" width="600" alt="RYNDAI floating command bar" />
+</p>
+
+---
+
+## What RYNDAI Can Do
+
+- **Voice & Text Desktop Control:** Summon the compact floating bar with your global shortcut and speak or type commands like *"Open Notepad"*, *"Scroll down"*, or *"Reply to this email"*.
+- **Offline Speech & Local AI:** Bundles local `whisper-server.exe` speech-to-text and `llama-server.exe` support so voice and vision can run privately on your own Windows PC without sending audio or screenshots to the cloud.
+- **Cloud AI Flexibility:** Works with OpenAI (ChatGPT / Codex), Google Gemini (including Gemini Live), OpenRouter, DeepSeek, or custom OpenAI-compatible gateways.
+- **Built-in Local Commands:** Common actions (launching apps, stopping, scrolling, workflows) run locally without needing an API key or network round-trip.
+- **Approval Guard (Safety First):** Before clicking **Send**, **Delete**, **Pay**, or pressing **Enter** in a terminal, RYNDAI pauses and asks for explicit confirmation. You can take over with your mouse/keyboard or press Stop at any moment.
+
+---
+
+## How RYNDAI Works
+
+1. **Floating Bar (`app/bar.html`, `app/bar.js`):** A lightweight, always-on-top Electron window stays hidden until you press your global hotkey or click the tray icon.
+2. **Input Capture (`app/audio.js`, `app/whisper.js`):** Voice audio is captured locally and transcribed via `whisper-server.exe` (or streamed when using live voice providers). Typed commands skip transcription and go straight to the command pipeline.
+3. **Screen Context & Vision (`app/windows-capture.js`, `app/ai.js`):** When screen sharing is enabled, RYNDAI captures the active window or desktop, sends only the scoped frame to your chosen AI model (local or cloud), and maps returned coordinates to logical screen pixels.
+4. **Action Validation & Execution (`app/commands.js`, `app/controls/`, `vendor/controls/`):** Every action batch is validated before the first click or keystroke. RYNDAI rechecks window focus and cancellation state between steps and uses native Windows controls (`opensky-controls.exe` / `koffi`) for reliable input.
+5. **Approval Guard (`app/controls/guard.js`):** High-impact actions trigger a separate confirmation prompt showing the exact action and target text so no model output can silently send messages, delete files, or run shell commands.
+
+---
+
+## Quick Start (Windows .exe)
+
+1. Download [**RYNDAI-0.9.19-win-x64-Setup.exe**](https://github.com/codechisa03/RYNDAI/releases/download/v0.9.19/RYNDAI-0.9.19-win-x64-Setup.exe) from [GitHub Releases](https://github.com/codechisa03/RYNDAI/releases).
+   > **Note:** Because this community build is unsigned, Windows SmartScreen may show a warning. Click **More info** → **Run anyway**, or build directly from source below.
+2. Follow the **6-step Setup Wizard**:
+   - **Welcome** → **Choose AI Provider** (Cloud or Local) → **Connect Key / Model** → **Mic & Screen Access** → **Set Global Shortcut** → **Ready**.
+3. Press your shortcut anywhere on Windows to open the floating bar and start speaking or typing.
+
+For a full screenshot walkthrough of every setup and settings screen, visit **https://codechisa03.github.io/RYNDAI/**.
+
+---
+
+## Documentation
+
+- [Website & Visual Usage Guide](https://codechisa03.github.io/RYNDAI/)
+- [Feature Status](docs/FEATURE_STATUS.md)
+- [Windows Test Results](docs/TEST_RESULTS.md)
 - [Architecture](docs/ARCHITECTURE.md)
-- [Product guide](PRODUCT.md)
+- [Product Guide](PRODUCT.md)
+- [Security & Privacy](SECURITY.md)
 
-## Development
+---
 
-Use Node.js 24 and npm. Run the following from the repository root in a disposable development environment.
+## Build & Development (from Source)
+
+Use Node.js 24 and npm in a clean development environment:
 
 ```powershell
 node scripts/check-lockfile.js
 npm ci --ignore-scripts
 npm run check
+```
+
+To package the Windows `.exe` installer locally:
+
+```powershell
+npm run servers
+npx electron-builder --win nsis --x64 --publish never
 ```
 
 The Python service dependencies are listed in [backend/requirements.txt](backend/requirements.txt). See [the migration report](docs/MIGRATION_REPORT.md) for local checkout requirements.
