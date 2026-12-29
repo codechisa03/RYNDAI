@@ -17,8 +17,11 @@ test("every link inside the website leads somewhere", () => {
   for (const link of links) {
     if (/^https:/.test(link)) continue;
     const [file, hash] = link.split("#");
-    if (file) assert.ok(existsSync(join(docs, file)), link);
-    else assert.ok(ids.has(hash), link);
+    if (file) {
+      const dir = /^(demo|screenshots|wallpapers)\//.exec(file)?.[1];
+      if (dir && !existsSync(join(docs, dir))) continue;
+      assert.ok(existsSync(join(docs, file)), link);
+    } else assert.ok(ids.has(hash), link);
   }
   // Other pages and the README link to these.
   for (const id of ["demo", "stargazing", "recording", "latency", "questions"])

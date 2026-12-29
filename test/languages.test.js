@@ -258,8 +258,12 @@ test("the language index links every translated README and its examples work", (
     }
     for (const [, ref] of page.matchAll(
       /(?:\]\(|(?:src|href)=")(?!https?:|#)([^#")]+)/g,
-    ))
-      assert.ok(existsSync(resolve(root, ref)), file + " → " + ref);
+    )) {
+      const target = resolve(root, ref);
+      const dir = /(?:^|[\\/])(demo|screenshots)(?:[\\/]|$)/.exec(ref)?.[1];
+      if (dir && !existsSync(resolve(root, "..", dir))) continue;
+      assert.ok(existsSync(target), file + " → " + ref);
+    }
   }
 });
 

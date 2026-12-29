@@ -8,6 +8,12 @@ const korean = {
   "Recent activity": "최근 활동",
   Window: "창",
   Screen: "화면",
+  "Screen: On": "화면: 켜짐",
+  "Screen: Off": "화면: 꺼짐",
+  "On · RYNDAI can see your shared screen":
+    "켜짐 · RYNDAI가 공유된 화면을 볼 수 있습니다",
+  "Off · Turn on when you want RYNDAI to see your screen":
+    "꺼짐 · RYNDAI가 화면을 보게 하려면 켜세요",
   "Sharing screen": "화면 공유 중",
   "Screen sharing is off.": "화면 공유가 꺼져 있습니다.",
   "Screen sharing": "화면 공유",
@@ -1171,6 +1177,12 @@ const simplifiedChinese = {
   "Recent activity": "最近活动",
   Window: "窗口",
   Screen: "屏幕",
+  "Screen: On": "屏幕：开启",
+  "Screen: Off": "屏幕：关闭",
+  "On · RYNDAI can see your shared screen":
+    "开启 · RYNDAI 可以看到您共享的屏幕",
+  "Off · Turn on when you want RYNDAI to see your screen":
+    "关闭 · 需要让 RYNDAI 查看屏幕时请开启",
   "Sharing screen": "正在共享屏幕",
   "Screen sharing is off.": "屏幕共享已关闭。",
   "Screen sharing": "屏幕共享",
@@ -2280,6 +2292,12 @@ const traditionalChinese = {
   "Recent activity": "最近活動",
   Window: "視窗",
   Screen: "螢幕",
+  "Screen: On": "螢幕：開啟",
+  "Screen: Off": "螢幕：關閉",
+  "On · RYNDAI can see your shared screen":
+    "開啟 · RYNDAI 可以看到您分享的螢幕",
+  "Off · Turn on when you want RYNDAI to see your screen":
+    "關閉 · 需要讓 RYNDAI 查看螢幕時請開啟",
   "Sharing screen": "正在分享螢幕",
   "Screen sharing is off.": "螢幕分享已關閉。",
   "Screen sharing": "螢幕分享",

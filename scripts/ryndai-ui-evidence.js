@@ -377,18 +377,25 @@ app
         prefs.screenSharing = false;
         const bar = await open("bar", 520, 450);
         for (const on of [false, true, false]) {
-          if (!(await run(bar, `(() => {
+          if (
+            !(await run(
+              bar,
+              `(() => {
             const b = $("share-toggle");
             return b && b.offsetWidth >= 36 && b.offsetHeight >= 36 &&
               b.getAttribute("aria-checked") === "${on}" && prefs.screenSharing === ${on}
               && b.title.includes("OpenRouter") && !b.disabled;
-          })()`))) throw Error("Screen sharing switch state mismatch " + on);
+          })()`,
+            ))
+          )
+            throw Error("Screen sharing switch state mismatch " + on);
           await shot(bar, "switch-" + (on ? "on" : "off"));
           if (on) await run(bar, "show('working');0");
           await run(bar, "$('share-toggle').click();0");
           await wait(180);
           if (on) {
-            if (!(await run(bar, 'prefs.screenSharing === false'))) throw Error("Off failed");
+            if (!(await run(bar, "prefs.screenSharing === false")))
+              throw Error("Off failed");
             await run(bar, "show('idle');0");
           }
         }

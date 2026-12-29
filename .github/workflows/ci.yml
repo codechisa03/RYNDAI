@@ -172,6 +172,16 @@ jobs:
             npm run bench:desktop:window -- "${folder[0]}"
             npm run test:llama -- "$(dirname "${folder[0]}")/llama"
           fi
+      - name: Build Windows .exe installer
+        if: runner.os == 'Windows'
+        run: npx electron-builder --win nsis --x64 --publish never
+      - name: Upload Windows .exe installer
+        if: runner.os == 'Windows'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ryndai-windows-installer
+          path: dist/RYNDAI-*-win-x64-Setup.exe
+          if-no-files-found: error
 
   two-screens:
     name: Two screens · ubuntu-24.04
