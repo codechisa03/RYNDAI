@@ -3,20 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>RYNDAI — Control Your Windows Desktop by Voice or Text</title>
+    <title>RYNDAI — Desktop AI for Everyone</title>
     <meta
       name="description"
-      content="RYNDAI is a free, open-source Windows desktop AI assistant. Open apps, click, scroll, and type by voice or text using local models or cloud AI."
+      content="Control your Windows desktop by voice or text. Download RYNDAI v0.9.19 (.exe) and follow the visual setup and usage guide."
     />
     <link rel="canonical" href="https://codechisa03.github.io/RYNDAI/" />
-    <meta name="theme-color" content="#050a1c" />
-    <meta
-      property="og:title"
-      content="RYNDAI — Control Your Windows Desktop by Voice or Text"
-    />
+    <meta name="theme-color" content="#f5f6f8" />
+    <meta property="og:title" content="RYNDAI — Desktop AI for Everyone" />
     <meta
       property="og:description"
-      content="Download RYNDAI for Windows (.exe). Complete setup and usage guide with screenshots for voice control, text commands, local AI, and safety approvals."
+      content="Control your Windows desktop by voice or text. Open apps, click, scroll, and type with built-in approval safety."
     />
     <meta property="og:url" content="https://codechisa03.github.io/RYNDAI/" />
     <meta property="og:type" content="website" />
@@ -25,410 +22,419 @@
       content="https://codechisa03.github.io/RYNDAI/social.png"
     />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="site.css" />
-    <script defer src="site.js"></script>
+    <link rel="stylesheet" href="showcase.css" />
+    <script defer src="showcase.js"></script>
   </head>
-  <body class="ryndai-promo">
-    <header class="ry-nav">
-      <div class="ry-wrap ry-nav-inner">
-        <a class="ry-brand" href="#top">
-          <img src="icon.svg" alt="RYNDAI logo" width="28" height="28" />
-          <span>RYNDAI</span>
+  <body>
+    <div class="canvas">
+      <header class="topbar">
+        <a class="mark" href="#top" aria-label="RYNDAI Home">
+          <span class="mark-badge">RY</span>
         </a>
-        <nav class="ry-links" aria-label="Primary">
-          <a href="#install">Download</a>
-          <a href="#setup">Setup Guide</a>
-          <a href="#usage">How to Use</a>
-          <a href="#settings">Settings</a>
-          <a href="#questions">FAQ</a>
-        </nav>
-        <a
-          class="ry-btn ry-btn-sm"
-          href="https://github.com/codechisa03/RYNDAI/releases/download/v0.9.19/RYNDAI-0.9.19-win-x64-Setup.exe"
-        >
-          Download .exe
-        </a>
-      </div>
-    </header>
-
-    <main id="top">
-      <section class="ry-hero" id="install">
-        <div class="ry-wrap ry-hero-grid">
-          <div class="ry-hero-copy">
-            <p class="ry-badge">Version 0.9.19, Windows x64 · Open Source</p>
-            <h1>Your Windows desktop, controlled by voice or text.</h1>
-            <p class="ry-lead">
-              RYNDAI sees your screen when you choose, understands natural voice
-              or typed commands, and automates clicks, scrolling, and typing—with
-              built-in approval prompts before anything risky runs.
-            </p>
-            <div class="ry-actions">
-              <a
-                class="ry-btn"
-                href="https://github.com/codechisa03/RYNDAI/releases/download/v0.9.19/RYNDAI-0.9.19-win-x64-Setup.exe"
-              >
-                Download Windows Installer (.exe)
-              </a>
-              <a
-                class="ry-btn ry-btn-ghost"
-                href="https://github.com/codechisa03/RYNDAI/releases"
-              >
-                All Releases
-              </a>
-              <a
-                class="ry-btn ry-btn-ghost"
-                href="https://github.com/codechisa03/RYNDAI"
-              >
-                Source on GitHub
-              </a>
-            </div>
-            <p class="ry-note">
-              Free &amp; MIT-licensed · Works offline with Whisper &amp; local
-              models, or with OpenAI, Gemini, and OpenRouter.
-            </p>
-          </div>
-          <figure class="ry-hero-media">
-            <img
-              src="screenshots/bar-reply.png"
-              alt="RYNDAI floating command bar showing a response"
-              width="650"
-              height="223"
-            />
-            <figcaption>
-              The compact floating bar stays out of your way until you summon it
-              with your shortcut.
-            </figcaption>
-          </figure>
+        <div class="topbar-actions">
+          <a
+            class="pill-btn"
+            href="https://github.com/codechisa03/RYNDAI/releases/download/v0.9.19/RYNDAI-0.9.19-win-x64-Setup.exe"
+          >
+            GET .EXE
+          </a>
+          <button
+            class="menu-btn"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-drawer"
+          >
+            <span></span><span></span><span></span>
+          </button>
         </div>
-      </section>
+      </header>
 
-      <section class="ry-section" id="setup">
-        <div class="ry-wrap">
-          <div class="ry-head">
-            <p class="ry-kicker">Step-by-step onboarding</p>
-            <h2>First-time setup in 6 quick steps</h2>
+      <nav class="drawer" id="nav-drawer" hidden>
+        <a href="#install">Overview</a>
+        <a href="#setup">Setup Guide</a>
+        <a href="#usage">Daily Usage</a>
+        <a href="#settings">Settings &amp; Safety</a>
+        <a href="#questions">FAQ</a>
+        <a href="https://github.com/codechisa03/RYNDAI/releases">Releases</a>
+        <a href="https://github.com/codechisa03/RYNDAI">GitHub Source</a>
+      </nav>
+
+      <main id="top">
+        <section class="hero" id="install">
+          <div class="deck" role="region" aria-label="RYNDAI feature showcase">
+            <article class="slide" data-index="0">
+              <div class="slide-media slide-dark">
+                <img
+                  src="screenshots/bar-reply.png"
+                  alt="RYNDAI floating command bar"
+                />
+              </div>
+              <div class="slide-overlay">
+                <span class="slide-tag">01 · FLOATING BAR</span>
+                <h2>Command Bar</h2>
+                <p>Speak or type anywhere</p>
+              </div>
+            </article>
+
+            <article class="slide is-active" data-index="1">
+              <div class="slide-media slide-crimson">
+                <img
+                  src="screenshots/setup-welcome.png"
+                  alt="RYNDAI guided onboarding"
+                />
+              </div>
+              <div class="slide-overlay">
+                <span class="slide-tag">02 · VERSION 0.9.19</span>
+                <h2>RYNDAI</h2>
+                <p>Time to automate</p>
+              </div>
+            </article>
+
+            <article class="slide" data-index="2">
+              <div class="slide-media slide-olive">
+                <img
+                  src="screenshots/settings-ai.png"
+                  alt="RYNDAI local and cloud AI models"
+                />
+              </div>
+              <div class="slide-overlay">
+                <span class="slide-tag">03 · LOCAL &amp; CLOUD</span>
+                <h2>AI Models</h2>
+                <p>Whisper &amp; Vision</p>
+              </div>
+            </article>
+
+            <article class="slide" data-index="3">
+              <div class="slide-media slide-mint">
+                <img
+                  src="screenshots/settings-ask.png"
+                  alt="RYNDAI approval guard settings"
+                />
+              </div>
+              <div class="slide-overlay">
+                <span class="slide-tag">04 · SAFETY GUARD</span>
+                <h2>Approval</h2>
+                <p>Always in your control</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="deck-controls">
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="pager" role="tablist" aria-label="Showcase slides">
+              <button type="button" data-slide="0">1</button>
+              <button type="button" class="is-active" data-slide="1">2</button>
+              <button type="button" data-slide="2">3</button>
+              <button type="button" data-slide="3">4</button>
+            </div>
+          </div>
+
+          <div class="hero-foot">
+            <div class="tagline">
+              <p><strong>RYNDAI.</strong></p>
+              <p>Desktop AI for</p>
+              <p>Everyone.</p>
+            </div>
+
+            <div class="download-box">
+              <span class="box-label">Version 0.9.19, Windows x64 Installer</span>
+              <div class="box-row">
+                <span class="box-value">RYNDAI-0.9.19-win-x64-Setup.exe</span>
+                <a
+                  class="box-go"
+                  href="https://github.com/codechisa03/RYNDAI/releases/download/v0.9.19/RYNDAI-0.9.19-win-x64-Setup.exe"
+                  aria-label="Download RYNDAI Windows Installer"
+                >
+                  &#10148;
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="setup">
+          <div class="section-head">
+            <span class="eyebrow">01 / SETUP GUIDE</span>
+            <h2>Ready in 6 quick steps</h2>
             <p>
-              Run <code>RYNDAI-0.9.19-win-x64-Setup.exe</code> and follow the
-              guided setup wizard. Here is what each screen does:
+              Download and run <code>RYNDAI-0.9.19-win-x64-Setup.exe</code>,
+              then follow the guided onboarding screens below.
             </p>
           </div>
-          <div class="ry-grid">
-            <article class="ry-card">
+          <div class="gallery">
+            <article class="card">
               <img
                 src="screenshots/setup-welcome.png"
-                alt="RYNDAI Welcome screen"
+                alt="Step 1 Welcome screen"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <span class="ry-step">Step 1</span>
-                <h3>Welcome &amp; Overview</h3>
+              <div class="card-body">
+                <span class="step-num">01</span>
+                <h3>Welcome</h3>
                 <p>
-                  Launch RYNDAI after installation. Nothing is shared with any
-                  AI service until you explicitly ask or turn on screen sharing.
+                  Start RYNDAI. Your screen stays private until you turn on
+                  sharing or ask for help.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/setup-ai.png"
-                alt="Choose AI provider screen"
+                alt="Step 2 Choose AI provider"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <span class="ry-step">Step 2</span>
-                <h3>Choose Your AI Provider</h3>
+              <div class="card-body">
+                <span class="step-num">02</span>
+                <h3>Choose AI Provider</h3>
                 <p>
-                  Pick a cloud model (ChatGPT, Gemini, OpenRouter, DeepSeek) or
-                  run 100% locally on your own Windows PC.
+                  Pick OpenAI, Gemini, OpenRouter, DeepSeek, or run offline with
+                  local models.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/setup-key.png"
-                alt="API key or local model setup screen"
+                alt="Step 3 Connect API key or local model"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <span class="ry-step">Step 3</span>
-                <h3>Connect Your Key or Local Model</h3>
+              <div class="card-body">
+                <span class="step-num">03</span>
+                <h3>Connect Key or Local Model</h3>
                 <p>
-                  Paste your provider API key (stored securely in your local
-                  environment) or select an offline model.
+                  Enter your API key (kept locally on your machine) or choose a
+                  local model.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/setup-access.png"
-                alt="Permissions and screen access setup screen"
+                alt="Step 4 Enable permissions"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <span class="ry-step">Step 4</span>
-                <h3>Enable Screen &amp; Mic Access</h3>
+              <div class="card-body">
+                <span class="step-num">04</span>
+                <h3>Screen &amp; Mic Access</h3>
                 <p>
-                  Grant microphone and screen-capture permissions so RYNDAI can
-                  hear voice commands and see the active window when needed.
+                  Allow microphone and screen capture on Windows so RYNDAI can
+                  listen and see active windows.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/setup-shortcut.png"
-                alt="Global keyboard shortcut setup screen"
+                alt="Step 5 Set global shortcut"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <span class="ry-step">Step 5</span>
-                <h3>Set Your Global Shortcut</h3>
+              <div class="card-body">
+                <span class="step-num">05</span>
+                <h3>Global Shortcut</h3>
                 <p>
-                  Choose the hotkey that opens or toggles the RYNDAI floating
-                  bar from anywhere on Windows.
+                  Set the keyboard shortcut that summons the floating bar from
+                  any app.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/setup-ready.png"
-                alt="Setup complete screen"
+                alt="Step 6 Setup complete"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <span class="ry-step">Step 6</span>
-                <h3>Ready to Control</h3>
+              <div class="card-body">
+                <span class="step-num">06</span>
+                <h3>Ready to Go</h3>
                 <p>
-                  You are all set! Press your shortcut to start speaking or
-                  typing commands right away.
+                  Press your shortcut anytime and speak or type your first
+                  desktop task.
                 </p>
               </div>
             </article>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="ry-section ry-alt" id="usage">
-        <div class="ry-wrap">
-          <div class="ry-head">
-            <p class="ry-kicker">Daily workflow</p>
-            <h2>How to use the floating bar</h2>
+        <section class="section" id="usage">
+          <div class="section-head">
+            <span class="eyebrow">02 / DAILY USAGE</span>
+            <h2>How to control Windows with the bar</h2>
             <p>
-              Whether you prefer speaking or typing, RYNDAI keeps everything in
-              one minimal bar that never blocks your work.
+              One compact bar handles voice, typed commands, and step-by-step
+              action reviews.
             </p>
           </div>
-          <div class="ry-grid ry-grid-3">
-            <article class="ry-card">
+          <div class="gallery gallery-3">
+            <article class="card">
               <img
                 src="screenshots/bar.png"
-                alt="RYNDAI floating bar idle state"
+                alt="RYNDAI bar ready to listen"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>1. Summon &amp; Speak</h3>
+              <div class="card-body">
+                <span class="step-num">VOICE</span>
+                <h3>Press Shortcut &amp; Speak</h3>
                 <p>
-                  Press your shortcut and speak naturally—for example:
-                  <em>&ldquo;Open Notepad and type my meeting notes&rdquo;</em>
-                  or <em>&ldquo;Scroll down&rdquo;</em>.
+                  Say &ldquo;Open Notepad&rdquo;, &ldquo;Scroll down&rdquo;, or
+                  &ldquo;Reply to this email&rdquo;.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/bar-typing.png"
-                alt="RYNDAI floating bar typing mode"
+                alt="RYNDAI bar typing input"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>2. Or Type Quietly</h3>
+              <div class="card-body">
+                <span class="step-num">TEXT</span>
+                <h3>Or Type Any Command</h3>
                 <p>
-                  Prefer silence? Type any instruction directly into the bar.
-                  Built-in commands like opening apps, scrolling, and stopping
-                  execute instantly.
+                  Type instructions quietly whenever you prefer keyboard input
+                  over microphone.
                 </p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/bar-reply.png"
-                alt="RYNDAI floating bar reply view"
+                alt="RYNDAI bar response and review"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>3. Review &amp; Approve</h3>
+              <div class="card-body">
+                <span class="step-num">REVIEW</span>
+                <h3>Approve Risky Actions</h3>
                 <p>
-                  RYNDAI shows its answer or asks for your explicit approval
-                  before clicking Send, Delete, Pay, or running terminal
-                  commands.
+                  RYNDAI pauses before Send, Delete, Pay, or terminal Enter so
+                  you stay in control.
                 </p>
               </div>
             </article>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="ry-section" id="settings">
-        <div class="ry-wrap">
-          <div class="ry-head">
-            <p class="ry-kicker">Full control</p>
-            <h2>Settings, voice, and safety controls</h2>
-            <p>
-              Customize your AI provider, offline Whisper voice recognition,
-              approval rules, and system permissions anytime.
-            </p>
+        <section class="section" id="settings">
+          <div class="section-head">
+            <span class="eyebrow">03 / SETTINGS &amp; SAFETY</span>
+            <h2>Fine-tune voice, AI, and permissions</h2>
           </div>
-          <div class="ry-grid">
-            <article class="ry-card">
+          <div class="gallery">
+            <article class="card">
               <img
                 src="screenshots/settings-main.png"
-                alt="RYNDAI General Settings"
+                alt="General settings"
                 loading="lazy"
               />
-              <div class="ry-card-body">
+              <div class="card-body">
                 <h3>General &amp; Shortcut</h3>
-                <p>
-                  Toggle screen sharing, adjust your global shortcut, and
-                  configure launch preferences.
-                </p>
+                <p>Toggle screen sharing and update your global hotkey.</p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/settings-ai.png"
-                alt="RYNDAI AI Provider Settings"
+                alt="AI settings"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>AI Models &amp; Providers</h3>
-                <p>
-                  Switch between local models and cloud APIs, and inspect model
-                  capabilities.
-                </p>
+              <div class="card-body">
+                <h3>AI Providers</h3>
+                <p>Switch models between local inference and cloud APIs.</p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/settings-voice.png"
-                alt="RYNDAI Voice Settings"
+                alt="Voice settings"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>Local Voice (Whisper)</h3>
-                <p>
-                  Run fast, private speech-to-text directly on your machine with
-                  no audio sent to external servers.
-                </p>
+              <div class="card-body">
+                <h3>Local Whisper Voice</h3>
+                <p>Fast, offline speech recognition right on your PC.</p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/settings-ask.png"
-                alt="RYNDAI Approval and Safety Settings"
+                alt="Approval guard settings"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>Approval Guard</h3>
-                <p>
-                  Control when RYNDAI pauses to ask before destructive actions,
-                  sending messages, or running commands.
-                </p>
+              <div class="card-body">
+                <h3>Approval Rules</h3>
+                <p>Choose when RYNDAI asks for confirmation before acting.</p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/settings-access.png"
-                alt="RYNDAI Windows Access Settings"
+                alt="Access check settings"
                 loading="lazy"
               />
-              <div class="ry-card-body">
-                <h3>Permissions Check</h3>
-                <p>
-                  Verify microphone, screen capture, and input-control access on
-                  Windows in one place.
-                </p>
+              <div class="card-body">
+                <h3>Windows Permissions</h3>
+                <p>Check mic, screen capture, and input-control status.</p>
               </div>
             </article>
-
-            <article class="ry-card">
+            <article class="card">
               <img
                 src="screenshots/settings-more.png"
-                alt="RYNDAI Advanced Settings"
+                alt="Advanced settings"
                 loading="lazy"
               />
-              <div class="ry-card-body">
+              <div class="card-body">
                 <h3>Advanced &amp; Diagnostics</h3>
-                <p>
-                  Inspect logs, language settings, and local server status
-                  whenever you need to troubleshoot.
-                </p>
+                <p>Language selection, logs, and local server health.</p>
               </div>
             </article>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="ry-section ry-alt" id="questions">
-        <div class="ry-wrap">
-          <div class="ry-head">
-            <p class="ry-kicker">FAQ</p>
+        <section class="section" id="questions">
+          <div class="section-head">
+            <span class="eyebrow">04 / FAQ</span>
             <h2>Common questions</h2>
           </div>
-          <div class="ry-faq">
+          <div class="faq">
             <details open>
               <summary>
-                Windows SmartScreen shows a warning when opening the .exe. Is
-                that normal?
+                Windows SmartScreen warns on the .exe — how do I run it?
               </summary>
               <p>
-                Yes. Because the community release
-                <code>RYNDAI-0.9.19-win-x64-Setup.exe</code> is not signed with
-                a paid EV code-signing certificate, Windows SmartScreen may
-                prompt you. Click <strong>More info</strong> &rarr;
-                <strong>Run anyway</strong>, or build directly from the open
-                source code on GitHub.
+                The community release is unsigned. Click
+                <strong>More info</strong> &rarr; <strong>Run anyway</strong>,
+                or inspect and build directly from the GitHub source.
               </p>
             </details>
             <details>
-              <summary>Can I use RYNDAI completely offline?</summary>
+              <summary>Can I run RYNDAI offline?</summary>
               <p>
-                Yes. RYNDAI bundles local Whisper speech recognition and
-                supports local vision/language models so your voice and screen
-                never leave your computer.
+                Yes. RYNDAI bundles local Whisper voice recognition and supports
+                local vision/language models.
               </p>
             </details>
             <details>
-              <summary>How does RYNDAI keep me in control?</summary>
+              <summary>Where can I download updates and source code?</summary>
               <p>
-                Every action batch is validated before execution, you can press
-                Stop or take over the mouse/keyboard at any moment, and
-                high-impact actions (Send, Delete, Pay, terminal Enter) require
-                explicit approval.
+                All installers and source archives are published on
+                <a href="https://github.com/codechisa03/RYNDAI/releases"
+                  >GitHub Releases</a
+                >.
               </p>
             </details>
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
+      </main>
 
-    <footer class="ry-footer">
-      <div class="ry-wrap ry-footer-inner">
-        <p>RYNDAI v0.9.19 · MIT License</p>
-        <p>
-          <a href="https://github.com/codechisa03/RYNDAI">GitHub</a> ·
+      <footer class="foot">
+        <p>&copy; 2026 RYNDAI · MIT Open Source</p>
+        <div class="foot-links">
+          <a href="https://github.com/codechisa03/RYNDAI">GitHub</a>
           <a href="https://github.com/codechisa03/RYNDAI/releases">Releases</a>
-        </p>
-      </div>
-    </footer>
+          <a href="#questions">FAQ</a>
+        </div>
+      </footer>
+    </div>
   </body>
 </html>
